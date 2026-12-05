@@ -6,7 +6,9 @@ Pending: the new 5-8 minute demo video URL. Application changes, deployment and 
 
 ## Submission links and decision
 
-[GitHub repository](https://github.com/chenwang266/DSO576_Project) | [Public live app](https://dso576project-final1.streamlit.app/) | New 5-8 minute demo: PENDING.
+- **GitHub repository:** [https://github.com/chenwang266/DSO576_Project](https://github.com/chenwang266/DSO576_Project)
+- **Live dashboard:** [https://dso576project-final1.streamlit.app/](https://dso576project-final1.streamlit.app/)
+- **New demo video (5-8 minutes): PENDING.** Chen Wang's new recording URL will be inserted before submission.
 
 An Airbnb marketplace strategy manager uses same-date LA peer comparisons and repeated price gaps to select segments for human pricing review. For example, Manhattan Beach / Entire home / 3 bedrooms shows premiums of 138.8% in March and 121.6% in June. Its repeated gap warrants investigation alongside coverage and composition cautions. These are advertised prices and repeated cross-sections, not optimal-price, occupancy, revenue or causal estimates.
 
