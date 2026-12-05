@@ -14,6 +14,6 @@ Historical individual contributions are linked to original commits in response-l
 | Real decision walkthrough | Required grading evidence | A marketplace strategy manager selects a comparable group, reviews repeated gaps and cautions, and saves evidence for follow-up | Team integration (committer: ruininglyu) | Final app and 5–8 minute new demo | App walkthrough verified; recording pending |
 | Final deployment and links | Required assignment | Verify public access, source/version agreement and controls beyond demo | Team integration (committer: ruininglyu) | Fresh live check record and final source revision | Complete; fresh reports saved |
 | Response letter | Required submission | Link repo/app/video; answer feedback in order; include actual PORTS use and verified individual contributions | Team integration (committer: ruininglyu) | response-letter.pdf | Draft prepared; new video link pending |
-| New demo recording | Required; team records | Provide script and operating route; team records and uploads | Recording teammate to confirm | Viewable 5–8 minute video link | Pending |
+| New demo recording | Required; team records | Use the short script and final live app; record and upload | Chen Wang | Viewable 5–8 minute video link | Pending recording/upload; previous demo was recorded by Will Samuels |
 
 Deadline: December 4, 2026, 11 p.m. Pacific. Keep all three links reachable through finals week. No separate slide deck is requested in the supplied assignment.

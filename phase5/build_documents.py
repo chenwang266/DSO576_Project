@@ -1,7 +1,7 @@
 """Render the English response-letter Markdown as a reviewable PDF (requires reportlab)."""
 from pathlib import Path
 import argparse,html,re,textwrap
-from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,Preformatted
+from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,Preformatted,PageBreak
 from reportlab.lib.styles import getSampleStyleSheet,ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import letter
@@ -29,6 +29,7 @@ def build(source,destination):
  while i<len(lines):
   line=lines[i].strip()
   if not line:i+=1;continue
+  if line=='<!-- PAGEBREAK -->':story.append(PageBreak());i+=1;continue
   if line.startswith('```'):
    block=[];i+=1
    while i<len(lines) and not lines[i].strip().startswith('```'):block.extend(textwrap.wrap(clean(lines[i]),94,replace_whitespace=False,drop_whitespace=False) or ['']);i+=1

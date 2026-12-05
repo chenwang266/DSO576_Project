@@ -1,21 +1,39 @@
-# DSO576_Project
-Short-Term Rental Marketplace Health
+# Los Angeles Airbnb Pricing Review
 
-## Phase 5 final refinement
+DSO 576 final project. The dashboard helps a marketplace strategy manager choose Los Angeles neighborhood, room-type and bedroom segments for human pricing review.
 
-The Phase 5 source updates the visual dashboard used in the demo: readable chart defaults, segment-responsive review priorities, and portable saved views. See [Phase 5 checks and submission status](phase5/README.md), [feedback action list](phase5/action-list.md), and [actual PORTS agent instructions](agents/pricing-review-agent.md).
+## Final submission links
 
-**Target Streamlit dashboard:** https://dso576project-final1.streamlit.app/
-Deploy **streamlit_visual.py** to use this interface. The older root streamlit_app.py is a separate app. The Phase 3 Sites deployment below is a separate host and does not update when this repository changes.
+- **Live dashboard:** https://dso576project-final1.streamlit.app/
+- **Team repository:** https://github.com/chenwang266/DSO576_Project
+- **New final demo:** pending recording/upload by **Chen Wang**. The previous demo was recorded by **Will Samuels**.
 
-## Phase 3: Los Angeles Airbnb Pricing Review
+The deployed entry point is **streamlit_visual.py**. The application uses the frontend and prepared evidence in site/dist/. The earlier Sites prototype and standalone streamlit_app.py are not the final submission route.
 
-**[Open the public dashboard](https://la-pricing-review-visual.belovedferret.chatgpt.site/)** · [Deployment and verification](DEPLOYMENT.md)
+## Start here
 
-This tool helps an Airbnb marketplace strategy manager decide which Los Angeles neighborhood × room type × bedroom groups deserve human pricing review. Compare advertised prices to same-date LA peers, check whether premiums or discounts repeat across March and June, review evidence coverage and composition, and export supporting evidence.
+- [Three-page response-letter source](phase5/response-letter.md) — only the new video URL remains to be inserted.
+- [Short recording script](phase5/demo-script.md) — target about 5:40; the required video length is 5–8 minutes.
+- [Actual PORTS agent instructions](agents/pricing-review-agent.md).
+- [Feedback action list](phase5/action-list.md) and [agent findings and decisions](phase5/agent-review.md).
+- [Verification reports and screenshots](phase5/reports).
+- [Deployment settings](DEPLOYMENT.md) and [reproduction guide](phase5/README.md).
 
-The public Site uses aggregate evidence from two Inside Airbnb Los Angeles snapshots (March 16 and June 15, 2026). It supports exploratory pricing review. It does not estimate optimal prices, bookings, occupancy, revenue, demand, or causal effects. Changes in listing composition and missing bedrooms can affect cross-snapshot comparisons.
+## Run locally
 
-**Run the deployed frontend locally:** from this repository's root, run `python3 -m http.server 8502 --directory site/dist` and open `http://localhost:8502/`. The source and required aggregate data are in `site/`; no Python analysis server is needed for this view. See [visual analysis and local Streamlit instructions](visual_dashboard/README.md) for the canonical pipeline, tests, and data regeneration. The separate [root Streamlit setup](STREAMLIT_SETUP.md) remains available.
+~~~sh
+python -m pip install -r requirements.txt
+streamlit run streamlit_visual.py
+~~~
 
-**Demo video:** https://drive.google.com/file/d/1_y--C8Kjcek-AQx0iDLNzHG5sSXjwh9I/view?usp=sharing
+For a static frontend preview, run python -m http.server 18502 --directory site/dist and open http://localhost:18502/.
+
+## Evidence and interpretation
+
+Two supplied Inside Airbnb LA snapshots (March 16 and June 15, 2026) support advertised-price comparisons and repeated-gap review. Inclusive LA peers use the same date, room type, bedroom group and shared filters. The app does not estimate optimal prices, bookings, occupancy, revenue, demand or causal effects. Price coverage, bedroom composition and source cautions remain visible.
+
+The recorded application release passed 66 automated tests, 9 local browser groups and 8 hosted groups, including served-script/source matching. Scope and timestamps are in [the verification summary](phase5/reports/verification-summary.json) and [live report](phase5/reports/live_check.json). These are recorded checks, not a guarantee of future uptime.
+
+## Previous demo — historical reference only
+
+[Phase 3 demo, recorded by Will Samuels](https://drive.google.com/file/d/1_y--C8Kjcek-AQx0iDLNzHG5sSXjwh9I/view?usp=sharing). This is not the new final-demo link.
