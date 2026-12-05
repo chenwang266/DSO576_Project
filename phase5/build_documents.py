@@ -20,11 +20,11 @@ def inline(s):
  return s
 def build(source,destination):
  styles=getSampleStyleSheet()
- styles.add(ParagraphStyle(name='Text',fontName='Helvetica',fontSize=9.6,leading=14,spaceAfter=7,textColor=colors.HexColor('#29473e'),splitLongWords=True))
+ styles.add(ParagraphStyle(name='Text',fontName='Helvetica',fontSize=9.6,leading=13.2,spaceAfter=6,textColor=colors.HexColor('#29473e'),splitLongWords=True))
  styles.add(ParagraphStyle(name='SmallCell',parent=styles['Text'],fontSize=8.2,leading=11,spaceAfter=0))
  styles.add(ParagraphStyle(name='CodeSmall',fontName='Courier',fontSize=7.5,leading=10,spaceAfter=10,backColor=colors.HexColor('#f0f5f2'),borderPadding=8))
  for name,size in [('Title',21),('Heading1',16),('Heading2',12.5),('Heading3',11)]:
-  styles[name].fontName='Helvetica-Bold';styles[name].fontSize=size;styles[name].leading=size*1.2;styles[name].textColor=colors.HexColor('#174c45');styles[name].spaceBefore=12;styles[name].spaceAfter=8
+  styles[name].fontName='Helvetica-Bold';styles[name].fontSize=size;styles[name].leading=size*1.2;styles[name].textColor=colors.HexColor('#174c45');styles[name].spaceBefore=10;styles[name].spaceAfter=7;styles[name].keepWithNext=True
  lines=source.read_text(encoding='utf-8').splitlines();story=[];i=0
  while i<len(lines):
   line=lines[i].strip()
@@ -56,7 +56,7 @@ def build(source,destination):
   story.append(Paragraph(inline(' '.join(para)),styles['Text']))
  def footer(canvas,doc):
   canvas.saveState();canvas.setStrokeColor(colors.HexColor('#c8dbd1'));canvas.line(60,42,552,42)
-  canvas.setFont('Helvetica',7.6);canvas.setFillColor(colors.HexColor('#5b7568'));canvas.drawString(60,29,'DSO 576 | Review draft - final links, live verification and contributions pending')
+  canvas.setFont('Helvetica',7.6);canvas.setFillColor(colors.HexColor('#5b7568'));canvas.drawString(60,29,'DSO 576 | Review draft - new demo video link pending')
   canvas.drawRightString(552,29,str(doc.page));canvas.restoreState()
  doc=SimpleDocTemplate(str(destination),pagesize=letter,rightMargin=60,leftMargin=60,topMargin=42,bottomMargin=56,title='DSO 576 Phase 5 Response Letter - REVIEW DRAFT',author='DSO 576 project team')
  doc.build(story,onFirstPage=footer,onLaterPages=footer)

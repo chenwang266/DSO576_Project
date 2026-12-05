@@ -20,4 +20,4 @@ The independent raw-data audit directly parsed both archives without project cal
 
 Further repairs from actual checks: explicit UTF-8 reading fixes Windows GBK decoding; restore-success messages are guarded against failure/stale requests; old-bundle content is not presented as newly loaded results. Reports contain actual outcomes rather than conclusions inferred from historical records.
 
-Final matching-deployment verification is separate. The team evaluated the advice and remains responsible for the outcome.
+Final matching-deployment verification is separately recorded in reports/live_check.json: 8 hosted groups passed, with served app/analysis source matching the local release. The team evaluated the advice and remains responsible for the outcome.

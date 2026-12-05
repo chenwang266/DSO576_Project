@@ -41,8 +41,8 @@ The browser-check script documents its requirements and command line. Original v
 - `phase5/response-letter.md`: submission draft, pending final live verification, new video link and team-confirmed contributions.
 - `phase5/demo-script.md`: proposed 5–8 minute recording route.
 
-## Remaining release steps
+## Current release and remaining submission step
 
-Verify the actual Streamlit entry point and publish the reviewed GitHub revision. Check the final app without signing in, including a scenario beyond the demo, and record its source revision. The team records/uploads a new 5–8 minute demo, confirms actual contributions, inserts final links, and submits one response-letter.pdf by December 4, 2026 at 11 p.m. Pacific. Keep all three links reachable through finals week.
+PR #2 is merged. Application release df398facd4e846d5627b5d24941693d2927a22d8 is deployed at https://dso576project-final1.streamlit.app/. All 8 actual hosted check groups passed, including served JavaScript matching local source; see reports/live_check.json. Historical contributions are supported by original commit links. The team records/uploads a new 5–8 minute demo, inserts its viewable URL, and submits one response-letter.pdf by December 4, 2026 at 11 p.m. Pacific. Keep all three links reachable through finals week.
 
 Do not use historical reports as proof of current live behavior. The Sites deployment mentioned in Phase 3 documents is a separate host and is not republished by a GitHub push.
