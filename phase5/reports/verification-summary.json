@@ -1,6 +1,6 @@
 {
   "base_revision": "674c02d3a2a8f51b5a31ba83dd28859428912295",
-  "scope": "Fresh local checks; final deployed revision and new video pending.",
+  "scope": "Fresh local and actual hosted checks; new demo video pending.",
   "tests": [
     {
       "suite": "root Python",
@@ -34,5 +34,9 @@
     "site\\dist\\style.css": "75e445824d6bea0d9a1f2df19ae6c10903e6d8da270c929d7cc03b1b4d56fa32",
     "streamlit_visual.py": "07252e9639a4c87f6ceb6451ae5c8c055775baacb7fa87ee726526f159de271c"
   },
-  "browser_local_groups_passed": 9
+  "browser_local_groups_passed": 9,
+  "application_release_revision": "df398facd4e846d5627b5d24941693d2927a22d8",
+  "live_check_report": "phase5/reports/live_check.json",
+  "hosted_groups_passed": 8,
+  "github_ci": "PR #2 verify checks passed"
 }

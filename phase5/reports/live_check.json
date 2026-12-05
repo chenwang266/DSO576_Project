@@ -1,0 +1,169 @@
+{
+  "checked_at_utc": "2026-12-05T06:25:36.321405+00:00",
+  "hosted_url": "https://dso576project-final1.streamlit.app/",
+  "verification": "actual hosted app in an ephemeral browser context",
+  "checks": [
+    {
+      "name": "hosted_source_matches_local_app_and_analysis",
+      "passed": true,
+      "details": {
+        "source_matches_local": true,
+        "frame_url": "about:srcdoc",
+        "wake_requested": false
+      }
+    },
+    {
+      "name": "hosted_default_readability",
+      "passed": true,
+      "details": {
+        "visible_charts": 2,
+        "detail_context_collapsed": true,
+        "save_view_control": true,
+        "screenshot": "phase5/reports/screenshots/live_phase5.png"
+      }
+    },
+    {
+      "name": "hosted_segments_and_three_scopes",
+      "passed": true,
+      "details": {
+        "selected_segments": [
+          {
+            "neighborhood": "Hollywood",
+            "bedrooms": "1 bedroom",
+            "ranked": 1,
+            "bar_customdata": [
+              [
+                "Hollywood",
+                "Entire home/apt",
+                "1 bedroom",
+                1,
+                3.7032658489729697,
+                414,
+                "Hollywood · Entire home · 1 BR"
+              ]
+            ]
+          },
+          {
+            "neighborhood": "Manhattan Beach",
+            "bedrooms": "3 bedroom",
+            "ranked": 1,
+            "bar_customdata": [
+              [
+                "Manhattan Beach",
+                "Entire home/apt",
+                "3 bedroom",
+                1,
+                121.58693115519253,
+                88,
+                "Manhattan Beach · Entire home · 3 BR"
+              ]
+            ]
+          }
+        ],
+        "comparable_ranked": 93,
+        "market_ranked": 319,
+        "scope_control": true
+      }
+    },
+    {
+      "name": "hosted_actual_csv5_with_scope_and_settings",
+      "passed": true,
+      "details": {
+        "downloaded_rows": 5,
+        "verified_settings_metadata": {
+          "review_scope": "market",
+          "selected_neighborhood": "Manhattan Beach",
+          "selected_room": "Entire home/apt",
+          "selected_bedroom": "1 bedroom",
+          "view_snapshot": "june",
+          "direction_filter": "Both",
+          "visible_priority_limit": "5",
+          "minimum_priced": "20",
+          "coverage_warning_threshold": "0.8"
+        }
+      }
+    },
+    {
+      "name": "hosted_save_restore_json_roundtrip",
+      "passed": true,
+      "details": {
+        "saved_names": [
+          "QA A 20261205T062544Z",
+          "QA B 20261205T062544Z"
+        ],
+        "a_settings": {
+          "snapshot": "june",
+          "neighborhood": "Hollywood",
+          "room": "Entire home/apt",
+          "bedroom": "1 bedroom",
+          "stay": "0",
+          "source": "0",
+          "minimum": 20,
+          "coverage": 80,
+          "scope": "selected",
+          "top": 5,
+          "direction": "Both",
+          "tab": "shortlist"
+        },
+        "b_settings": {
+          "snapshot": "march",
+          "neighborhood": "Manhattan Beach",
+          "room": "Entire home/apt",
+          "bedroom": "3 bedroom",
+          "stay": "2",
+          "source": "1",
+          "minimum": 12,
+          "coverage": 75,
+          "scope": "comparable",
+          "top": 10,
+          "direction": "Premium",
+          "tab": "shortlist"
+        },
+        "restore_a_b": true,
+        "json_download_delete_import_restore": true,
+        "final_restore_status": "Restored “QA B 20261205T062544Z”. Results use the current supplied evidence.",
+        "temporary_views_deleted": true
+      }
+    },
+    {
+      "name": "hosted_empty_high_threshold",
+      "passed": true,
+      "details": {
+        "minimum_priced": 10000,
+        "ranked": 0,
+        "explained_empty_result": true
+      }
+    },
+    {
+      "name": "hosted_reset_after_verification",
+      "passed": true,
+      "details": {
+        "filters_reset": true,
+        "final_tab": "detail",
+        "context_ephemeral": true
+      }
+    },
+    {
+      "name": "hosted_no_javascript_page_errors",
+      "passed": true,
+      "details": {}
+    }
+  ],
+  "source": {
+    "local_app_js_sha256_lf": "ce8befdd3215dcbd8ecffc5b655da02e4be56ba7cf97823efa521a01eab630de",
+    "local_analysis_js_sha256_lf": "838fa69e36607d12a17b2d06a862bde3d4c84099541a69791c745b9ef2ca9114",
+    "expected_embedded_app_sha256_lf": "ea4e5cd277006f748f1d6f52debd8ce5b5928d83841eaa0bb800664f4f2159d9",
+    "expected_embedded_analysis_sha256_lf": "dbdd454211a721944f05a53ec40dec9a7a0dcd3e6ad9a134d42419f69ca579d1",
+    "served_embedded_app_sha256_lf": "ea4e5cd277006f748f1d6f52debd8ce5b5928d83841eaa0bb800664f4f2159d9",
+    "served_embedded_analysis_sha256_lf": "dbdd454211a721944f05a53ec40dec9a7a0dcd3e6ad9a134d42419f69ca579d1",
+    "app_source_matches": true,
+    "analysis_source_matches": true
+  },
+  "page_errors": [],
+  "initial_http_status": 200,
+  "final_url": "https://dso576project-final1.streamlit.app/",
+  "page_title": "LA Pricing Review · Visual Analytics · Streamlit",
+  "completed_at_utc": "2026-12-05T06:25:52.805856+00:00",
+  "all_live_checks_passed": true,
+  "application_release_revision": "df398facd4e846d5627b5d24941693d2927a22d8"
+}

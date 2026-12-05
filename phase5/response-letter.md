@@ -2,12 +2,12 @@
 
 DSO 576 · Los Angeles Airbnb Pricing Review · December 4, 2026
 
-Pending finalization: new 5–8 minute video link, final published revision, and verification that deployment matches it. Local checks do not prove the online app was updated.
+Pending finalization: insert the new 5–8 minute demo video link after team recording. The application is deployed and the hosted checks below are complete.
 
 ## Submission links
 
 - Team repository: [Final team repository](https://github.com/chenwang266/DSO576_Project)
-- Final live app target: [Los Angeles Pricing Review](https://dso576project-final1.streamlit.app/)
+- Final live app: [Los Angeles Pricing Review](https://dso576project-final1.streamlit.app/)
 - New demo: PENDING TEAM RECORDING AND UPLOAD. The old Phase 3 video is not the final demo.
 
 ## User and decision value
@@ -85,13 +85,13 @@ Read-only source inspection, terminal, Python, Node.js and browser automation wh
 
 | Check | Actual outcome and scope |
 | --- | --- |
-| Root Python tests | 5 passed; pandas3.1.2, NumPy2.5.5, Plotly7.2.0, Streamlit1.68.0. Separate root path. |
-| Visual Python tests | 55 passed; pinned pandas2.3.3, NumPy2.5.4, Plotly6.3.1, Streamlit1.50.0, pytest8.4.2. |
-| Phase 5 Node tests | 6 passed: scopes, scope-before-rank, high-threshold/absent evidence, view round-trip, invalid imports, limits and CSV. |
-| Python/browser parity | 36 cases, 42,303 comparisons passed; phase5/reports/site-parity.json. Backend parity is distinct from an independent raw-data oracle. |
-| Independent raw audit | 2,233 segments, 53,604 comparisons, zero mismatches for evidence-0-0.json; three default persistence examples also matched. |
-| Local browser checks | 9 groups passed, static and actual Streamlit iframe; page-error lists empty. phase5/reports/browser_check.json. |
-| Final matching deployment | Pending final publication/deployment verification. |
+| Root Python tests | 5 passed; separate root interface. |
+| Visual Python tests | 55 passed; pinned analysis environment. |
+| Phase 5 Node tests | 6 passed; scopes, saved views, invalid inputs and limits. |
+| Python/browser parity | 36 cases; 42,303 comparisons passed. reports/site-parity.json. |
+| Independent raw audit | 2,233 segments; 53,604 comparisons; zero mismatches. Unfiltered bundle; three persistence examples. |
+| Local browser checks | 9 groups passed, including actual Streamlit iframe. No JavaScript page errors. reports/browser_check.json. |
+| Hosted verification | 8 groups passed; served scripts match release. reports/live_check.json. |
 
 The 66 tests are distinct from parity comparisons/browser groups. The independent audit directly parsed both original gzip CSVs without project calculation imports, checking local and inclusive LA-peer counts, coverage, median and linear P25/P75 across dates. Scope: unfiltered bundle plus three persistence examples, not all 12 bundles. See phase5/independent_check.py and reports/independent_check.json.
 
@@ -99,13 +99,13 @@ Additional repairs: Windows GBK frontend decoding fixed with explicit UTF-8 in s
 
 ## Deployment
 
-The visual frontend is site/dist/, embedded by streamlit_visual.py. The separate streamlit_app.py is a different interface. The Streamlit link was awakened and observed without sign-in while still serving the pre-change wrapper. Record final revision and fresh matching-deployment checks before submission. A GitHub push does not republish separate Sites hosting.
+The visual frontend is site/dist/, embedded by streamlit_visual.py. The separate streamlit_app.py is a different interface. The initial pre-change deployment was awakened for comparison. After the reviewed release merged, a fresh, unauthenticated browser verified the updated hosted application. The served app and analysis scripts matched local source, and the default view, three scopes, actual top-five CSV, saved-view JSON round trip, high-threshold empty result and reset all passed. A GitHub push does not republish separate Sites hosting.
 
-Final revision: PENDING. Matching-deployment check time/results: PENDING. Keep all three links reachable through finals week.
+Application release: [verified source revision](https://github.com/chenwang266/DSO576_Project/commit/df398facd4e846d5627b5d24941693d2927a22d8). Hosted checks: December 04, 2026 at 10:25:36 p.m. Pacific (UTC-8). All 8 groups passed; report: phase5/reports/live_check.json. Keep all three links reachable through finals week.
 
 ## Verifiable contributions across project history
 
-These are source-supported historical contributions, not invented allocations of this week's AI-assisted integration. The team should confirm descriptions.
+These project-history contributions are supported by the linked original commits; they do not assign this week's AI-assisted integration to teammates speculatively.
 
 | Teammate | Contribution | Evidence |
 | --- | --- | --- |
@@ -119,4 +119,4 @@ Phase 5 integration/documentation used Codex assistance. The team owns review, i
 
 ## Submission
 
-Insert the new video and final revision/live evidence, confirm contributions, export and visually inspect response-letter.pdf. One teammate submits that PDF to Brightspace Hand In Work by December 4, 2026, 11 p.m. Pacific.
+Insert the new video link, export and visually inspect the final response-letter.pdf. One teammate submits that PDF to Brightspace Hand In Work by December 4, 2026, 11 p.m. Pacific.
