@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: selected priorities respond to each segment dimension; peer metrics remain intact
+ok 1 - selected priorities respond to each segment dimension; peer metrics remain intact
+  ---
+  duration_ms: 1.3112
+  type: 'test'
+  ...
+# Subtest: broader scopes are explicit and filter BEFORE ranking
+ok 2 - broader scopes are explicit and filter BEFORE ranking
+  ---
+  duration_ms: 4.0455
+  type: 'test'
+  ...
+# Subtest: high threshold and absent evidence produce empty ranks, not invented zero gaps
+ok 3 - high threshold and absent evidence produce empty ranks, not invented zero gaps
+  ---
+  duration_ms: 33.9968
+  type: 'test'
+  ...
+# Subtest: portable views round-trip every setting and isolate immutable snapshots
+ok 4 - portable views round-trip every setting and isolate immutable snapshots
+  ---
+  duration_ms: 1.2812
+  type: 'test'
+  ...
+# Subtest: invalid imported settings are rejected atomically
+ok 5 - invalid imported settings are rejected atomically
+  ---
+  duration_ms: 0.5727
+  type: 'test'
+  ...
+# Subtest: view names, limits, harmless markup and CSV contents remain safe
+ok 6 - view names, limits, harmless markup and CSV contents remain safe
+  ---
+  duration_ms: 1.0594
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 173.7096

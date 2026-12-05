@@ -1,0 +1,224 @@
+{
+  "checked_at_utc": "2026-12-05T06:08:44.156017+00:00",
+  "environment": "local only; not deployed verification",
+  "checks": [
+    {
+      "name": "static_default_readability",
+      "passed": true,
+      "details": {
+        "visible_charts": 2,
+        "supporting_context_collapsed": true
+      }
+    },
+    {
+      "name": "static_segment_and_scope_response",
+      "passed": true,
+      "details": {
+        "selected_cases": [
+          {
+            "neighborhood": "Hollywood",
+            "room": "Entire home/apt",
+            "bedroom": "1 bedroom",
+            "priorities": 1,
+            "selected_status": [
+              "SELECTED EVIDENCE",
+              "Hollywood · Entire home · 1 BR",
+              ""
+            ]
+          },
+          {
+            "neighborhood": "Manhattan Beach",
+            "room": "Entire home/apt",
+            "bedroom": "1 bedroom",
+            "priorities": 1,
+            "selected_status": [
+              "SELECTED EVIDENCE",
+              "Manhattan Beach · Entire home · 1 BR",
+              ""
+            ]
+          },
+          {
+            "neighborhood": "Manhattan Beach",
+            "room": "Private room",
+            "bedroom": "1 bedroom",
+            "priorities": 0,
+            "selected_status": [
+              "SELECTED EVIDENCE",
+              "Manhattan Beach · Private room · 1 BR",
+              ""
+            ]
+          },
+          {
+            "neighborhood": "Manhattan Beach",
+            "room": "Private room",
+            "bedroom": "3 bedroom",
+            "priorities": 0,
+            "selected_status": [
+              "SELECTED EVIDENCE",
+              "Manhattan Beach · Private room · 3 BR",
+              ""
+            ]
+          }
+        ],
+        "comparable_ranked": 93,
+        "comparable_candidate_count": 257,
+        "market_ranked": 319,
+        "market_candidate_count": 2233
+      }
+    },
+    {
+      "name": "static_actual_visible_csv_export",
+      "passed": true,
+      "details": {
+        "downloaded_data_rows": 5,
+        "ranks": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "name": "static_full_views_roundtrip_and_invalid_import",
+      "passed": true,
+      "details": {
+        "saved_names": [
+          "A",
+          "B"
+        ],
+        "restored_settings": {
+          "snapshot": "march",
+          "neighborhood": "Hollywood",
+          "room": "Entire home/apt",
+          "bedroom": "1 bedroom",
+          "stay": "2",
+          "source": "1",
+          "minimum": "12",
+          "coverage": "75",
+          "scope": "comparable",
+          "top": "5",
+          "direction": "Both",
+          "tab": "shortlist"
+        },
+        "reload_restore": true,
+        "fresh_context_import_restore": true,
+        "invalid_import_atomic": true
+      }
+    },
+    {
+      "name": "static_empty_high_threshold",
+      "passed": true,
+      "details": {
+        "ranked": 0,
+        "explained_empty_result": true
+      }
+    },
+    {
+      "name": "static_failed_restore_does_not_claim_success",
+      "passed": true,
+      "details": {
+        "status": "Imported 2 views. Matching names were replaced; other views were kept.",
+        "error": "Failed to fetch",
+        "false_success_avoided": true
+      }
+    },
+    {
+      "name": "static_storage_disabled_fallback",
+      "passed": true,
+      "details": {
+        "memory_restore": true,
+        "portable_export": true,
+        "storage_unavailable_message": true
+      }
+    },
+    {
+      "name": "static_mobile_390_no_page_overflow",
+      "passed": true,
+      "details": {
+        "detail": {
+          "viewport": 390,
+          "body": 390,
+          "root": 390
+        },
+        "priorities": {
+          "viewport": 390,
+          "body": 390,
+          "root": 390
+        }
+      }
+    },
+    {
+      "name": "streamlit_actual_iframe_save_export_import",
+      "passed": true,
+      "details": {
+        "frontend_loaded": true,
+        "save_status": "Saved “Wrapper A” in this browser. Export a copy for another device.",
+        "downloaded_names": [
+          "Wrapper A"
+        ],
+        "import_restore_all_settings": true,
+        "page_errors": []
+      }
+    },
+    {
+      "name": "live_read_only_access_observation",
+      "passed": true,
+      "details": {
+        "final_url": "https://dso576project-final1.streamlit.app/",
+        "http_status": 200,
+        "page_title": "Streamlit",
+        "visible_text_excerpt": "Zzzz\n\nThis app has gone to sleep due to inactivity. Would you like to wake it back up?\n\nYes, get this app back up!\nIf you believe this is a bug, please contact us or visit the Streamlit forums.",
+        "frames": [
+          "https://dso576project-final1.streamlit.app/",
+          "https://qjmnz4vd2y07.statuspage.io/embed/frame"
+        ]
+      }
+    }
+  ],
+  "page_errors": {
+    "static": [],
+    "streamlit": []
+  },
+  "live_read_only_observation": {
+    "final_url": "https://dso576project-final1.streamlit.app/",
+    "http_status": 200,
+    "page_title": "Streamlit",
+    "visible_text_excerpt": "Zzzz\n\nThis app has gone to sleep due to inactivity. Would you like to wake it back up?\n\nYes, get this app back up!\nIf you believe this is a bug, please contact us or visit the Streamlit forums.",
+    "frames": [
+      "https://dso576project-final1.streamlit.app/",
+      "https://qjmnz4vd2y07.statuspage.io/embed/frame"
+    ]
+  },
+  "all_local_checks_passed": true,
+  "live_wake_observation": {
+    "checked_at_utc": "2026-12-05T06:11:33.970258+00:00",
+    "purpose": "Bounded normal wake action; inspect existing public deployment only",
+    "wake_control_html": "<button type=\"button\" class=\"_button_qx90d_1 _button_primary_qx90d_26 _restartButton_2xb9v_14\" data-testid=\"wakeup-button-viewer\">Yes, get this app back up!</button>",
+    "wake_requested": true,
+    "final_url": "https://dso576project-final1.streamlit.app/",
+    "title": "LA Pricing Review · Visual Analytics · Streamlit",
+    "visible_text_excerpt": "Hosted with Streamlit\n\nCreated by chenwang266",
+    "frame_urls": [
+      "https://dso576project-final1.streamlit.app/",
+      "https://qjmnz4vd2y07.statuspage.io/embed/frame",
+      "https://dso576project-final1.streamlit.app/~/+/",
+      "about:srcdoc"
+    ],
+    "iframe_text_excerpts": [
+      "Status...\n\nThis will be shown if an incident or maintenance is posted on your status page.\nView latest updates",
+      "Skip to main content\nFork",
+      "LA↗\nPRICING REVIEW\nMARKETPLACE INTELLIGENCE\nYOUR COMPARABLE SEGMENT\nSnapshot\n15 June 2026\n16 March 2026\nNeighborhood\nActon\nAdams-Normandie\nAgoura Hills\nAgua Dulce\nAlhambra\nAlondra Park\nAltadena\nAngeles Crest\nArcadia\nArleta\nArlington Heights\nArtesia\nAthens\nAtwater Village\nAvalon\nAvocado Heights\nAzusa\nBaldwin Hills/Crenshaw\nBaldwin Park\nBel-Air\nBell\nBell Gardens\nBellflower\nBeverly Crest\nBeverly Grove\nBeverly Hills\nBeverlywood\nBoyle Heights\nBrentwood\nBroadway-Manchester\nBurbank\nCalabasas\nCanoga Park\nCarson\nCarthay\nCastaic\nCastaic Canyons\nCentral-Alameda\nCentury City\nCerritos\nCharter Oak\nChatsworth\nChatsworth Reservoir\nChesterfield Square\nCheviot Hills\nChinatown\nCitrus\nClaremont\nCommerce\nCompton\nCovina\nCudahy\nCulver City\nCypress Park\nDel Aire\nDel Rey\nDesert View Highlands\nDiamond Bar\nDowney\nDowntown\nDuarte\nEagle Rock\nEast Compton\nEast Hollywood\nEast Los Angeles\nEast Pasadena\nEast San Gabriel\nEast Whittier\nEcho Park\nEl Monte\nEl Segundo\nEl Sereno\nElizabeth Lake\nElysian Park\nElysian Valley\nEncino\nExposition Park\nFairfax\nFlorence\nFlorence-Firestone\nGardena\nGlassell Park\nGlendale\nGlendora\nGramercy Park\nGranada Hills\nGreen Meadows\nGreen Valley\nGriffith Park\nHacienda Heights\nHancock Park\nHarbor City\nHarbor Gateway\nHarvard Heights\nHarvard Park\nHasley Canyon\nHawaiian Gardens\nHawthorne\nHermosa Beach\nHidden Hills\nHighland Park\nHistoric South-Central\nHollywood\nHollywood Hills\nHollywood Hills West\nHuntington Park\nHyde Park\nIndustry\nInglewood\nIrwindale\nJefferson Park\nKoreatown\nLa Canada Flintridge\nLa Crescenta-Montrose\nLa Habra Heights\nLa Mirada\nLa Puente\nLa Verne\nLadera Heights\nLake Balboa\nLake Hughes\nLake Los Angeles\nLake View Terrace\nLakewood\nLancaster\nLarchmont\nLawndale\nLeimert Park\nLennox\nLeona Valley\nLincoln Heights\nLomita\nLong Beach\nLopez/Kagel Canyons\nLos Feliz\nLynwood\nMalibu\nManchester Square\nManhattan Beach\nMar Vista\nMarina del Rey\nMayflower Village\nMaywood\nMid-City\nMid-Wilshire\nMission Hills\nMonrovia\nMontebello\nMontecito Heights\nMonterey Park\nMount Washington\nNorth El Mont"
+    ],
+    "existing_frontend_features": {
+      "dashboard_frames": 1,
+      "current_segment": "Hollywood · Entire home/apt · 1 BR",
+      "save_view_control": 0,
+      "default_visible_charts": 7,
+      "detail_context_control": 0,
+      "priority_scope_control": 0,
+      "priority_description": "Start with a pattern worth reviewing\n\nAll LA segments under your shared stay/source filters. Detail selectors do not limit this list."
+    }
+  }
+}

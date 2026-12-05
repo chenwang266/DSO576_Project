@@ -11,7 +11,7 @@ from src.config import ROOT
 from src.data_access import load_data
 from src.history import comparison,shortlist
 
-parser=argparse.ArgumentParser();parser.add_argument('--site',type=Path,required=True);parser.add_argument('--node',default='node');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--site',type=Path,required=True);parser.add_argument('--node',default='node');parser.add_argument('--report',type=Path,help='Write fresh evidence here instead of replacing the historical report');args=parser.parse_args()
 frame,_=load_data(ROOT/'data/processed')
 site=args.site.resolve();catalog=json.loads((site/'dist/assets/catalog.json').read_text())
 checks=[]
@@ -28,4 +28,6 @@ with tempfile.TemporaryDirectory() as temp:
     result=subprocess.run([args.node,str(site/'verify-data.mjs'),str(expected)],capture_output=True,text=True)
     print(result.stdout)
     if result.returncode:print(result.stderr,file=sys.stderr);raise SystemExit(result.returncode)
-    (ROOT/'reports/site_parity.json').write_text(result.stdout)
+    report=args.report or ROOT/'reports/site_parity.json'
+    report.parent.mkdir(parents=True,exist_ok=True)
+    report.write_text(result.stdout)

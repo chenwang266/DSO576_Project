@@ -1,0 +1,38 @@
+{
+  "base_revision": "674c02d3a2a8f51b5a31ba83dd28859428912295",
+  "scope": "Fresh local checks; final deployed revision and new video pending.",
+  "tests": [
+    {
+      "suite": "root Python",
+      "command": "python -m pytest -q tests",
+      "passed": 5,
+      "failed": 0,
+      "runtime": "Python3.13.15 pandas3.1.2 numpy2.5.5 plotly7.2.0 streamlit1.68.0"
+    },
+    {
+      "suite": "visual pipeline",
+      "command": "cd visual_dashboard && uv run pytest -q (with QA dependencies)",
+      "passed": 55,
+      "failed": 0,
+      "runtime": "Python3.13.15 pandas2.3.3 numpy2.5.4 plotly6.3.1 streamlit1.50.0 pytest8.4.2"
+    },
+    {
+      "suite": "Phase5 frontend",
+      "command": "node --test site/tests/phase5.test.mjs",
+      "passed": 6,
+      "failed": 0,
+      "runtime": "Node24.22.3"
+    }
+  ],
+  "parity_report": "phase5/reports/site-parity.json",
+  "independent_raw_data_report": "phase5/reports/independent_check.json",
+  "browser_report": "phase5/reports/browser_check.json",
+  "source_sha256": {
+    "site\\dist\\app.js": "e53d76dc782e4b1ff464b6138045df4e0a74d0062b9673662e23b947e7f63bf9",
+    "site\\dist\\analysis.js": "6c2dfd4fcfb4bc6117a8beac3274f89c38d9d610b7e83ade8f10524fc4327c32",
+    "site\\dist\\index.html": "0d2bd1ce242e530a6aa2237b2b4422cc241499a84ee11dd659fed83839f05b47",
+    "site\\dist\\style.css": "75e445824d6bea0d9a1f2df19ae6c10903e6d8da270c929d7cc03b1b4d56fa32",
+    "streamlit_visual.py": "07252e9639a4c87f6ceb6451ae5c8c055775baacb7fa87ee726526f159de271c"
+  },
+  "browser_local_groups_passed": 9
+}
