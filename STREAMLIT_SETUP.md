@@ -1,5 +1,20 @@
 # Deploy the pricing-review dashboard
 
+## Phase 5 visual dashboard deployment
+
+For the interface used in the team's demo and updated for Phase 5, use repository chenwang266/DSO576_Project, the reviewed release branch (main after merge), and main file **streamlit_visual.py**. Include the whole site/dist directory. Root requirements.txt supplies the adapter's runtime dependencies.
+
+The frontend and all aggregate evidence are bundled inside the Streamlit iframe; no separate Sites deployment or data server is required. The adapter reads text explicitly as UTF-8, and its cache fingerprint includes every bundled asset. Browser storage may be unavailable inside an embedded or privacy-restricted context; saved views then remain in session memory and can be exported/imported as JSON.
+
+Local launch: streamlit run streamlit_visual.py
+
+Before submission, verify the public link without signing in, the exact deployed source revision, all three review scopes, a saved-view round trip, and an actual scoped CSV download. See phase5/README.md for the fresh local evidence and remaining live checks.
+
+## Earlier standalone Streamlit interface
+
+The instructions below describe the separate streamlit_app.py, which is retained for compatibility.
+
+
 In Streamlit Community Cloud choose repository `chenwang266/DSO576_Project`,
 branch `main`, and main file `streamlit_app.py`. Use Python 3.14 (the locally
 tested version). Dependencies are pinned in requirements.txt.

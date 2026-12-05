@@ -1,6 +1,13 @@
 # DSO576_Project
 Short-Term Rental Marketplace Health
 
+## Phase 5 final refinement
+
+The Phase 5 source updates the visual dashboard used in the demo: readable chart defaults, segment-responsive review priorities, and portable saved views. See [Phase 5 checks and submission status](phase5/README.md), [feedback action list](phase5/action-list.md), and [actual PORTS agent instructions](agents/pricing-review-agent.md).
+
+**Target Streamlit dashboard:** https://dso576project-final1.streamlit.app/
+Deploy **streamlit_visual.py** to use this interface. The older root streamlit_app.py is a separate app. The Phase 3 Sites deployment below is a separate host and does not update when this repository changes.
+
 ## Phase 3: Los Angeles Airbnb Pricing Review
 
 **[Open the public dashboard](https://la-pricing-review-visual.belovedferret.chatgpt.site/)** · [Deployment and verification](DEPLOYMENT.md)

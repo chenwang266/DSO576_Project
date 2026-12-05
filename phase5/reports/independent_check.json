@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-12-05T06:18:41.881995+00:00",
+  "scope": "Original gzip CSVs independently parsed with Python stdlib; all stay/source categories (evidence-0-0.json); all prepared segments local and inclusive LA peer counts, coverage, median and linear quartiles; three sample default minimum/persistence/score checks",
+  "limitations": [
+    "Does not cover the other eleven stay/source filter bundles.",
+    "Default minimum-20 premium, persistence and score checks cover three named examples, not all segments.",
+    "Local numerical audit only; no browser or live deployment claim."
+  ],
+  "method": {
+    "project_calculation_functions_imported": false,
+    "dimension_rules": "Whitespace normalization; known neighborhood/canonical room; nonnegative integral bedrooms:0=Studio,1-5 explicit,6+=6+ bedrooms",
+    "price_rules": "Ordinary optional USD/comma tokens; finite positive only; missing prices remain in listing denominator",
+    "peer_definition": "Pool all known LA neighborhoods including selected; same room/bedroom",
+    "median": "statistics.median",
+    "quartiles": "Sorted values at (n-1)*q, linearly interpolated",
+    "premium": "100*(local median / inclusive LA peer median - 1); both priced counts>=20",
+    "persistence": "Same nonzero sign across both dates",
+    "score": "Smaller absolute March/June premium, percentage points",
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-09
+  },
+  "inputs": [
+    {
+      "snapshot": "2026-03-16",
+      "path": "data/raw/listings-2026-03-16.csv.gz",
+      "raw_rows": 46088,
+      "valid_dimension_rows": 42892,
+      "sha256": "ffdef08afe58b62e57cffb9da0f1daa97bf76e223fe98ce9e2022dd330976fc6"
+    },
+    {
+      "snapshot": "2026-06-15",
+      "path": "data/raw/listings-2026-06-15.csv.gz",
+      "raw_rows": 43751,
+      "valid_dimension_rows": 34179,
+      "sha256": "ebc99e8a5ff2f60cbd91323571c2bdf1f8c2c74fe3ac9669d7c9a24d2294dec5"
+    }
+  ],
+  "prepared_bundle": {
+    "path": "site/dist/assets/evidence-0-0.json",
+    "sha256": "4429260922bc8e86fd843d568bbbd938989abb6b1e837ff3cc049641891b59b9"
+  },
+  "prepared_segments": 2233,
+  "numeric_and_status_checks": 53604,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "samples": [
+    {
+      "segment": [
+        "Hollywood",
+        "Entire home/apt",
+        "1 bedroom"
+      ],
+      "snapshots": {
+        "march": {
+          "local": {
+            "listing_rows": 575,
+            "priced_rows": 414,
+            "price_coverage": 0.72,
+            "median_price_usd": 162.91,
+            "p25_price_usd": 109.81,
+            "p75_price_usd": 232.615
+          },
+          "inclusive_LA_peer": {
+            "listing_rows": 11845,
+            "priced_rows": 9534,
+            "price_coverage": 0.8048965808357957,
+            "median_price_usd": 169.175,
+            "p25_price_usd": 118.155,
+            "p75_price_usd": 246.0
+          },
+          "default_minimum": 20,
+          "default_sufficient": true,
+          "premium_pct": -3.7032658489729697
+        },
+        "june": {
+          "local": {
+            "listing_rows": 482,
+            "priced_rows": 403,
+            "price_coverage": 0.8360995850622407,
+            "median_price_usd": 160.87,
+            "p25_price_usd": 108.08500000000001,
+            "p75_price_usd": 243.45
+          },
+          "inclusive_LA_peer": {
+            "listing_rows": 11226,
+            "priced_rows": 9685,
+            "price_coverage": 0.862729378229111,
+            "median_price_usd": 180.66,
+            "p25_price_usd": 123.15,
+            "p75_price_usd": 273.88
+          },
+          "default_minimum": 20,
+          "default_sufficient": true,
+          "premium_pct": -10.954278755673641
+        }
+      },
+      "default_persistence_status": "Persistent discount",
+      "default_review_score": 3.7032658489729697
+    },
+    {
+      "segment": [
+        "Hollywood",
+        "Entire home/apt",
+        "3 bedroom"
+      ],
+      "snapshots": {
+        "march": {
+          "local": {
+            "listing_rows": 118,
+            "priced_rows": 98,
+            "price_coverage": 0.8305084745762712,
+            "median_price_usd": 383.735,
+            "p25_price_usd": 251.975,
+            "p75_price_usd": 521.0074999999999
+          },
+          "inclusive_LA_peer": {
+            "listing_rows": 5524,
+            "priced_rows": 4783,
+            "price_coverage": 0.8658580738595221,
+            "median_price_usd": 384.58,
+            "p25_price_usd": 271.985,
+            "p75_price_usd": 565.0699999999999
+          },
+          "default_minimum": 20,
+          "default_sufficient": true,
+          "premium_pct": -0.2197202142596999
+        },
+        "june": {
+          "local": {
+            "listing_rows": 115,
+            "priced_rows": 95,
+            "price_coverage": 0.8260869565217391,
+            "median_price_usd": 414.82,
+            "p25_price_usd": 274.29999999999995,
+            "p75_price_usd": 608.825
+          },
+          "inclusive_LA_peer": {
+            "listing_rows": 5593,
+            "priced_rows": 4981,
+            "price_coverage": 0.8905775075987842,
+            "median_price_usd": 428.5,
+            "p25_price_usd": 296.74,
+            "p75_price_usd": 646.0
+          },
+          "default_minimum": 20,
+          "default_sufficient": true,
+          "premium_pct": -3.1925320886814434
+        }
+      },
+      "default_persistence_status": "Persistent discount",
+      "default_review_score": 0.2197202142596999
+    },
+    {
+      "segment": [
+        "Manhattan Beach",
+        "Entire home/apt",
+        "3 bedroom"
+      ],
+      "snapshots": {
+        "march": {
+          "local": {
+            "listing_rows": 105,
+            "priced_rows": 88,
+            "price_coverage": 0.8380952380952381,
+            "median_price_usd": 918.5,
+            "p25_price_usd": 613.0875000000001,
+            "p75_price_usd": 1178.0
+          },
+          "inclusive_LA_peer": {
+            "listing_rows": 5524,
+            "priced_rows": 4783,
+            "price_coverage": 0.8658580738595221,
+            "median_price_usd": 384.58,
+            "p25_price_usd": 271.985,
+            "p75_price_usd": 565.0699999999999
+          },
+          "default_minimum": 20,
+          "default_sufficient": true,
+          "premium_pct": 138.83197254147382
+        },
+        "june": {
+          "local": {
+            "listing_rows": 113,
+            "priced_rows": 97,
+            "price_coverage": 0.8584070796460177,
+            "median_price_usd": 949.5,
+            "p25_price_usd": 705.78,
+            "p75_price_usd": 1466.42
+          },
+          "inclusive_LA_peer": {
+            "listing_rows": 5593,
+            "priced_rows": 4981,
+            "price_coverage": 0.8905775075987842,
+            "median_price_usd": 428.5,
+            "p25_price_usd": 296.74,
+            "p75_price_usd": 646.0
+          },
+          "default_minimum": 20,
+          "default_sufficient": true,
+          "premium_pct": 121.58693115519253
+        }
+      },
+      "default_persistence_status": "Persistent premium",
+      "default_review_score": 121.58693115519253
+    }
+  ]
+}

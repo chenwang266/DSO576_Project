@@ -20,7 +20,7 @@ def script(source):
 def build_dashboard(directory=SITE):
     """Package the exact Site frontend without external hosting or an HTTP server."""
     directory = Path(directory)
-    catalog = json.loads((directory / "assets/catalog.json").read_text())
+    catalog = json.loads((directory / "assets/catalog.json").read_text(encoding="utf-8"))
     names = ["catalog.json", *dict.fromkeys(catalog["bundles"].values())]
     payloads = {}
     for name in names:
@@ -42,18 +42,18 @@ async function fetchAsset(path) {
   return {ok: true, json: async () => value};
 }
 """
-    analysis = (directory / "analysis.js").read_text()
+    analysis = (directory / "analysis.js").read_text(encoding="utf-8")
     analysis = re.sub(r"\bexport (?=const |function )", "", analysis)
-    app = (directory / "app.js").read_text()
+    app = (directory / "app.js").read_text(encoding="utf-8")
     app, imports = re.subn(r"^import .*? from './analysis\.js';\s*", "", app, count=1)
     if imports != 1:
         raise ValueError("Frontend imports changed; update the Streamlit asset adapter.")
     app = app.replace("await fetch(", "await fetchAsset(")
-    html = (directory / "index.html").read_text()
+    html = (directory / "index.html").read_text(encoding="utf-8")
     html = html.replace('<link rel="stylesheet" href="style.css">',
-                        "<style>" + (directory / "style.css").read_text() + "</style>")
+                        "<style>" + (directory / "style.css").read_text(encoding="utf-8") + "</style>")
     html = html.replace('<script src="assets/plotly.min.js"></script>',
-                        script((directory / "assets/plotly.min.js").read_text()))
+                        script((directory / "assets/plotly.min.js").read_text(encoding="utf-8")))
     html = html.replace('<script type="module" src="app.js"></script>',
                         script(loader + "\n" + analysis + "\n" + app))
     return html
