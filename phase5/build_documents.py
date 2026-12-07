@@ -1,4 +1,4 @@
-"""Render the English response-letter Markdown as a reviewable PDF (requires reportlab)."""
+"""Render the final English response-letter Markdown as a PDF (requires reportlab)."""
 from pathlib import Path
 import argparse,html,re,textwrap
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,Preformatted,PageBreak
@@ -57,10 +57,10 @@ def build(source,destination):
   story.append(Paragraph(inline(' '.join(para)),styles['Text']))
  def footer(canvas,doc):
   canvas.saveState();canvas.setStrokeColor(colors.HexColor('#c8dbd1'));canvas.line(60,42,552,42)
-  canvas.setFont('Helvetica',7.6);canvas.setFillColor(colors.HexColor('#5b7568'));canvas.drawString(60,29,'DSO 576 | Review draft - new demo video link pending')
+  canvas.setFont('Helvetica',7.6);canvas.setFillColor(colors.HexColor('#5b7568'));canvas.drawString(60,29,'DSO 576 | Los Angeles Airbnb Pricing Review')
   canvas.drawRightString(552,29,str(doc.page));canvas.restoreState()
- doc=SimpleDocTemplate(str(destination),pagesize=letter,rightMargin=60,leftMargin=60,topMargin=42,bottomMargin=56,title='DSO 576 Phase 5 Response Letter - REVIEW DRAFT',author='DSO 576 project team')
+ doc=SimpleDocTemplate(str(destination),pagesize=letter,rightMargin=60,leftMargin=60,topMargin=42,bottomMargin=56,title='DSO 576 Phase 5 Response Letter',author='DSO 576 project team')
  doc.build(story,onFirstPage=footer,onLaterPages=footer)
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('--output-dir',type=Path,default=ROOT/'phase5/drafts');args=parser.parse_args();args.output_dir.mkdir(parents=True,exist_ok=True)
- target=args.output_dir/'response-letter-DRAFT.pdf';build(ROOT/'phase5/response-letter.md',target);print(target)
+ parser=argparse.ArgumentParser();parser.add_argument('--output-dir',type=Path,default=ROOT/'phase5/rendered');args=parser.parse_args();args.output_dir.mkdir(parents=True,exist_ok=True)
+ target=args.output_dir/'response-letter.pdf';build(ROOT/'phase5/response-letter.md',target);print(target)

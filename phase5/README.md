@@ -4,7 +4,7 @@
 
 - Live dashboard: https://dso576project-final1.streamlit.app/
 - GitHub: https://github.com/chenwang266/DSO576_Project
-- New final demo: pending recording/upload by **Chen Wang**.
+- Final demo: [Recording by Chen Wang](https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link).
 - Previous demo recorder: **Will Samuels**.
 
 The final app uses streamlit_visual.py and site/dist/. Legacy interfaces remain for historical tests, not as alternate final deployment instructions.
@@ -18,8 +18,9 @@ The final app uses streamlit_visual.py and site/dist/. Legacy interfaces remain 
 - [action-list.md](action-list.md): feedback actions and current status.
 - [agent-review.md](agent-review.md): actual accepted/changed advice and resulting repairs.
 - [reports/](reports/): numerical, local-browser and hosted evidence.
+- [Final public-link check](reports/submission-links.json): anonymous repository access, dashboard rendering and final-video playback/duration, checked separately from the application regression suite.
 
-The new final-video link is the remaining submission-content placeholder. Insert it into the response-letter source and repository README, generate and visually inspect the final PDF, and have one teammate upload response-letter.pdf to Brightspace. Keep all three links accessible through finals week.
+The final-video link is included in the response-letter source and repository README. Generate and visually inspect the final PDF, then have one teammate upload response-letter.pdf to Brightspace. Keep all three links accessible through finals week.
 
 ## Reproduce checks
 
@@ -40,7 +41,7 @@ streamlit run streamlit_visual.py
 
 phase5/browser_check.py and phase5/live_check.py document their Playwright/browser requirements and command-line flags. Original pipeline/test commands are in visual_dashboard/README.md. Generated canonical data remain local.
 
-To render a review PDF (install reportlab in your authoring environment):
+To render the final response-letter.pdf (install reportlab in your authoring environment):
 
 ~~~sh
 python phase5/build_documents.py --output-dir /path/to/outputs

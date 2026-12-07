@@ -6,13 +6,13 @@ DSO 576 final project. The dashboard helps a marketplace strategy manager choose
 
 - **Live dashboard:** https://dso576project-final1.streamlit.app/
 - **Team repository:** https://github.com/chenwang266/DSO576_Project
-- **New final demo:** pending recording/upload by **Chen Wang**. The previous demo was recorded by **Will Samuels**.
+- **Final demo:** [Watch the final recording by Chen Wang](https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link). The previous demo was recorded by **Will Samuels**.
 
 The deployed entry point is **streamlit_visual.py**. The application uses the frontend and prepared evidence in site/dist/. The earlier Sites prototype and standalone streamlit_app.py are not the final submission route.
 
 ## Start here
 
-- [Three-page response-letter source](phase5/response-letter.md) — only the new video URL remains to be inserted.
+- [Final three-page response-letter source](phase5/response-letter.md), including all three submission links and the complete PORTS appendix.
 - [Short recording script](phase5/demo-script.md) — target about 5:40; the required video length is 5–8 minutes.
 - [Actual PORTS agent instructions](agents/pricing-review-agent.md).
 - [Feedback action list](phase5/action-list.md) and [agent findings and decisions](phase5/agent-review.md).

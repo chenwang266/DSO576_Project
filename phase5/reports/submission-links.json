@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-07T05:49:01.048306+00:00",
+  "scope": "Public entry access and final video playback metadata; not a repeat of the application regression suite or a full audiovisual review.",
+  "github": {
+    "url": "https://github.com/chenwang266/DSO576_Project",
+    "http_status": 200,
+    "anonymous_access_confirmed": true
+  },
+  "live_app": {
+    "url": "https://dso576project-final1.streamlit.app/",
+    "http_status": 200,
+    "current_segment": "Hollywood · Entire home/apt · 1 BR",
+    "anonymous_dashboard_render_confirmed": true,
+    "page_title": "LA Pricing Review · Visual Analytics · Streamlit"
+  },
+  "final_demo": {
+    "url": "https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link",
+    "checked_at_utc": "2026-12-07T05:47:40.345951+00:00",
+    "context": "new ephemeral browser, no saved cookies or account",
+    "anonymous_playback_confirmed": true,
+    "duration_seconds": 350.50521541950116,
+    "player_duration_display": "5:51",
+    "within_required_5_to_8_minutes": true
+  },
+  "all_three_public_links_confirmed": true
+}

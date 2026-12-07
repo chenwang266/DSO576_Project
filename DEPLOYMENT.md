@@ -10,7 +10,7 @@
 | Dependencies | root requirements.txt |
 | Required frontend | entire site/dist directory, including assets |
 | Visitor access | public; no sign-in |
-| New demo recorder | Chen Wang; final video link pending |
+| Final demo | [Recording by Chen Wang](https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link) |
 
 The Streamlit adapter bundles the actual HTML/CSS/JavaScript frontend, Plotly and the prepared aggregate evidence into its iframe. It does not need a separate Sites deployment, analysis server or database. A push to the configured GitHub branch is the normal source update route; check the live app after deployment rather than assuming a push succeeded.
 
@@ -29,7 +29,7 @@ Open the app without signing in. Check the two main charts, all three priority s
 
 The repeatable hosted check is phase5/live_check.py (requires Playwright and a browser). Recorded results are in phase5/reports/live_check.json. See phase5/README.md for numerical and local checks.
 
-Keep the repo, live app and final video accessible through finals week. The new final demo URL must be added to README.md and phase5/response-letter.md before submission.
+Keep the repo, live app and final video accessible through finals week. The final demo URL is included in README.md and phase5/response-letter.md.
 
 ## Retained project history
 

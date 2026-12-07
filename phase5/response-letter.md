@@ -1,14 +1,12 @@
-# DRAFT - Phase 5 Response Letter
+# Phase 5 Response Letter
 
-DSO 576 | Los Angeles Airbnb Pricing Review | December 4, 2026
-
-Pending: the new 5-8 minute demo video URL. Application changes, deployment and verification are complete.
+DSO 576 | Los Angeles Airbnb Pricing Review
 
 ## Submission links and decision
 
 - **GitHub repository:** [https://github.com/chenwang266/DSO576_Project](https://github.com/chenwang266/DSO576_Project)
 - **Live dashboard:** [https://dso576project-final1.streamlit.app/](https://dso576project-final1.streamlit.app/)
-- **New demo video (5-8 minutes): PENDING.** Chen Wang's new recording URL will be inserted before submission.
+- **Final demo video:** [https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link](https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link)
 
 An Airbnb marketplace strategy manager uses same-date LA peer comparisons and repeated price gaps to select segments for human pricing review. For example, Manhattan Beach / Entire home / 3 bedrooms shows premiums of 138.8% in March and 121.6% in June. Its repeated gap warrants investigation alongside coverage and composition cautions. These are advertised prices and repeated cross-sections, not optimal-price, occupancy, revenue or causal estimates.
 
@@ -32,6 +30,8 @@ We used the **Pricing Review QA Agent** ([agents/pricing-review-agent.md](https:
 
 [The review record](https://github.com/chenwang266/DSO576_Project/blob/main/phase5/agent-review.md) lists all findings and decisions. The team reviewed the advice and remains responsible for the outcome.
 
+<!-- PAGEBREAK -->
+
 Verification: **66 tests passed** (5 root Python, 55 visual pipeline, 6 frontend), plus **9 local browser groups and 8 hosted groups**. Python/frontend parity covered 36 cases and 42,303 comparisons. A separate script recalculated results directly from the original CSV files without calling the project calculation functions: 2,233 segments and 53,604 checks matched for the unfiltered bundle, plus three persistence examples; it does not independently cover the other 11 filtered bundles.
 
 Checks also found and repaired Windows UTF-8 loading, stale/failed restore messages and the CSV mismatch. Browser tests cover empty results, invalid imports, restricted storage, mobile layout and actual Streamlit iframe use. Hosted scripts matched [the application release](https://github.com/chenwang266/DSO576_Project/commit/df398facd4e846d5627b5d24941693d2927a22d8) on December 4 at 10:25 p.m. Pacific; no JavaScript page errors were captured. Detailed methods and outcomes stay in GitHub.
@@ -42,7 +42,7 @@ Project contributions and supporting repository records are summarized below.
 
 | Person | Project contribution | Verifiable record |
 | --- | --- | --- |
-| Chen Wang | Team repository/project foundation, pricing dashboard, Streamlit integration and recording of the new final demo. | [Team/project setup](https://github.com/chenwang266/DSO576_Project/commit/5d7adb0ac74b9c7c3bb819cdaf57ac22665310c8), [pricing app](https://github.com/chenwang266/DSO576_Project/commit/e4369a4d6905d64fc070ca4d09bc5b5e6a17c30e), [visual adapter](https://github.com/chenwang266/DSO576_Project/commit/d38aa30108d0377e8589f6b32ba177ec8a1b0b3e). New demo URL pending. |
+| Chen Wang | Team repository/project foundation, pricing dashboard, Streamlit integration and recording of the new final demo. | [Team/project setup](https://github.com/chenwang266/DSO576_Project/commit/5d7adb0ac74b9c7c3bb819cdaf57ac22665310c8), [pricing app](https://github.com/chenwang266/DSO576_Project/commit/e4369a4d6905d64fc070ca4d09bc5b5e6a17c30e), [visual adapter](https://github.com/chenwang266/DSO576_Project/commit/d38aa30108d0377e8589f6b32ba177ec8a1b0b3e), [final demo](https://drive.google.com/file/d/1wUAV_5Fz3TsE2jzmaKlonxKPjtVQ1BvD/view?usp=drive_link). |
 | Vincent Liang | Led original website and visual dashboard development, including charts, analysis checks and deployment handoff. | [Original website](https://github.com/chenwang266/DSO576_Project/commit/72e912a63dea3c375aaa13e7fd98106b718705b9), [visual dashboard and workflow](https://github.com/chenwang266/DSO576_Project/commit/7065756a1a71fe97d7954f36623050abe1463506). |
 | Will Samuels | Canonical-data pipeline, pricing/history analysis, Streamlit review dashboard and recording of the previous demo. | [Original implementation](https://github.com/chenwang266/DSO576_Project/commit/cd5a7eae20c472dbe117f2628ae190431094cac6), [previous demo](https://drive.google.com/file/d/1_y--C8Kjcek-AQx0iDLNzHG5sSXjwh9I/view?usp=sharing). |
 | Riley Lyu | Dashboard chart, review-priority and saved-view refinements; PORTS workflow, fixes, integration, testing and deployment. | [Implementation PR #2](https://github.com/chenwang266/DSO576_Project/pull/2), [verification PR #3](https://github.com/chenwang266/DSO576_Project/pull/3), fresh reports. |
@@ -52,7 +52,7 @@ AI assistance and team decisions are documented in the linked commits and agent 
 
 ## Submission
 
-After adding the new video link, one teammate submits the finalized response-letter.pdf to Brightspace by December 4, 2026 at 11 p.m. Pacific. Keep the repo, app and video reachable through finals week.
+One teammate submits this response-letter.pdf to Brightspace. The linked repository, public dashboard and final demonstration provide the supporting materials. Keep all three links accessible through finals week.
 
 
 <!-- PAGEBREAK -->
